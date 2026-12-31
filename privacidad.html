@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Privacidad de Resona</title>
+<link rel="icon" href="logo.svg">
+<style>:root{color-scheme:dark}*{margin:0;padding:0;box-sizing:border-box}
+body{background:#120e18;color:#f7f3f8;font:16px/1.6 "Segoe UI",system-ui,sans-serif}
+main,header,footer{max-width:860px;margin:0 auto;padding:24px}
+header,footer{display:flex;flex-wrap:wrap;gap:16px;align-items:center}
+header a.brand{display:flex;gap:12px;align-items:center;font-weight:800;font-size:20px;color:#f7f3f8;text-decoration:none;margin-right:auto}
+a{color:#ff8f5a}a:focus-visible{outline:2px solid #ff8f5a;outline-offset:3px}
+h1{font-size:clamp(30px,5vw,44px);line-height:1.15;margin:24px 0 16px}h2{font-size:22px;margin:32px 0 8px}
+p,ul,table{margin-bottom:14px}ul{padding-left:22px}p.lead{font-size:20px;color:#c8c0d0}
+img.shot{width:100%;height:auto;border-radius:14px;border:1px solid #3a3044;margin:12px 0}
+table{width:100%;border-collapse:collapse;display:block;overflow-x:auto}
+td,th{border:1px solid #3a3044;padding:8px 10px;text-align:left;vertical-align:top}
+footer{color:#b9b0c2;border-top:1px solid #3a3044;margin-top:40px}</style>
+</head>
+<body>
+<header><a class="brand" href="./"><img src="logo.svg" width="40" height="40" alt="">Resona</a><a href="privacidad.html">Privacidad</a><a href="terminos.html">Términos</a></header>
+<main>
+<h1>Privacidad de Resona</h1>
+<p>Última actualización: 29 de diciembre de 2026. Responsable: Alejandro Zalles (Ascenon), Bolivia. Contacto: ascenon.tech@gmail.com.</p>
+<ul>
+<li><strong>No hay cuentas, analíticas, publicidad ni servidores propios.</strong></li>
+<li><strong>El audio nunca sale del equipo.</strong> Tono, efectos, análisis y separación por IA se hacen localmente y no se graba nada en disco.</li>
+<li><strong>Video sincronizado:</strong> mientras la IA está activa se guardan en memoria los últimos fotogramas del video para mostrarlos con retraso. Se descartan al apagarla.</li>
+<li><strong>Letras:</strong> al abrir la pestaña Letra se envían el título, artista, álbum y duración del tema a lrclib.net. Si no abres esa pestaña no se envía nada.</li>
+<li><strong>Portadas e iconos:</strong> el panel carga la imagen que publica la propia web que estás escuchando.</li>
+<li><strong>Sincronización:</strong> la licencia se guarda en la sincronización de tu navegador para activarse en tus otros equipos.</li>
+<li><strong>Suscripción (Polar):</strong> si activas una licencia, la extensión envía a <code>api.polar.sh</code> la licencia y un código aleatorio de equipo para comprobarla. El pago se hace en la página de Polar, la extensión no ve tus datos de pago.</li>
+<li><strong>Pago por transferencia (solo si se ofrece):</strong> se hace en la app de tu banco o en Meru, la extensión no ve ni procesa ningún dato de pago. Para emitir la licencia se necesitan tu código de equipo (aleatorio, sin datos personales) y el comprobante que tú envíes.</li>
+<li><strong>Guardado local</strong> (<code>storage</code> del navegador): preferencias, ajustes de los temas que marques con ★ (con su nombre y dominio, hasta 300) y las últimas letras consultadas (hasta 60), las hojas de acordes (hasta 30 canciones), tus minutos de práctica y el volumen del metrónomo. Se borra al desinstalar la extensión.</li>
+</ul>
+<ul>
+<li><strong>Micrófono:</strong> solo lo usa la página del afinador, cuando tú la abres y das permiso. El sonido se analiza en tu equipo, no se graba ni se envía.</li>
+</ul>
+<h2>Permisos</h2>
+<table>
+<tr><th>Permiso</th><th>Para qué</th></tr>
+<tr><td><code>tabs</code></td><td>Saber qué pestaña suena y mostrar su título</td></tr>
+<tr><td><code>tabCapture</code>, <code>offscreen</code></td><td>Procesar el audio de la pestaña</td></tr>
+<tr><td><code>activeTab</code>, <code>sidePanel</code></td><td>Abrir el panel y autorizar la captura con tu clic</td></tr>
+<tr><td><code>storage</code></td><td>Guardar ajustes</td></tr>
+<tr><td><code>scripting</code></td><td>Al hacer clic en el icono, activar la detección en una pestaña que ya estaba abierta</td></tr>
+<tr><td>Acceso a páginas</td><td>Detectar el reproductor de cualquier web</td></tr>
+</table>
+<h2>Terceros</h2>
+<table>
+<tr><th>Servicio</th><th>Qué recibe</th><th>Cuándo</th></tr>
+<tr><td>LRCLIB (lrclib.net)</td><td>Título, artista, álbum y duración del tema, más tu dirección IP como en cualquier visita</td><td>Al usar la pestaña Letra</td></tr>
+<tr><td>Polar (polar.sh)</td><td>La licencia y un código aleatorio de equipo. En su página, tus datos de pago</td><td>Solo si usas Premium</td></tr>
+</table>
+<h2>Cuánto se guarda y cómo borrarlo</h2>
+<p>Los datos quedan en tu navegador hasta que los borres desde la extensión o la desinstales. Lo que guardes en la sincronización del navegador lo administra tu cuenta de Google, Microsoft o Mozilla.</p>
+<h2>Tus derechos</h2>
+<p>Puedes pedir saber qué datos tuyos se tratan, corregirlos, borrarlos u oponerte a su uso (en Bolivia, artículos 130 y 131 de la Constitución) escribiendo al contacto. Los datos de compra se piden también a Polar.</p>
+<h2>Cambios</h2>
+<p>Si cambia lo que la extensión envía o guarda, se actualiza esta página y se anota en las notas de la versión.</p>
+</main>
+<footer>Ascenon. Made by Alejandro Zalles, Bolivia. Contacto y soporte: <a href="mailto:ascenon.tech@gmail.com">ascenon.tech@gmail.com</a></footer>
+</body>
+</html>
